@@ -2706,27 +2706,27 @@ input, select, textarea {
 					}
 
 			.tiles article.style1 > .image:before {
-				background-color: #e5f1f13f;
+				background-color: #b2fafa3f;
 			}
 
 			.tiles article.style2 > .image:before {
-				background-color: #f67eee;
+				background-color: #aaaaaa3f;
 			}
 
 			.tiles article.style3 > .image:before {
-				background-color: #addb6b;
+				background-color: #b2fafa3f;
 			}
 
 			.tiles article.style4 > .image:before {
-				background-color: #d9f9fa;
+				background-color: #b2fafa3f;
 			}
 
 			.tiles article.style5 > .image:before {
-				background-color: #8315cd;
+				background-color: #b2fafa3f;
 			}
 
 			.tiles article.style6 > .image:before {
-				background-color: #f5f792;
+				background-color: #b2fafa3f;
 			}
 
 			body:not(.is-touch) .tiles article:hover > .image {
@@ -3327,3 +3327,21 @@ input, select, textarea {
 			}
 
 		}
+
+
+
+
+
+
+
+
+
+.tiles article > .image {
+  aspect-ratio: 1 / 1;
+}
+
+.tiles article > .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
