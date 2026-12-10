@@ -3345,3 +3345,40 @@ input, select, textarea {
   height: 100%;
   object-fit: cover;
 }
+
+
+.video-link {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 0;
+  border-radius: 8px;
+}
+
+.video-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  padding-left: 5px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  font-size: 30px;
+  transition: background 0.2s;
+}
+
+.video-link:hover .play-button,
+.video-link:focus-visible .play-button {
+  background: #c00;
+}
